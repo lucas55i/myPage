@@ -1,232 +1,465 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans&family=Gemunu+Libre:wght@200&display=swap"
-        rel="stylesheet" />
+    <title>Lucas Silva Correa de Jesus | Site Reliability Engineer · DevOps · Cloud</title>
+    <meta name="description" content="Portfólio de Lucas Silva Correa de Jesus, Site Reliability Engineer e DevOps Engineer com foco em cloud, infraestrutura como código, observabilidade e confiabilidade de sistemas em ambiente bancário.">
+    <meta name="author" content="Lucas Silva Correa de Jesus">
+    <meta name="theme-color" content="#faf7f2">
 
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="Lucas Silva Correa de Jesus | SRE · DevOps · Cloud & Infrastructure">
+    <meta property="og:description" content="Site Reliability Engineer com foco em cloud, infraestrutura como código, observabilidade e confiabilidade de sistemas críticos.">
+    <meta property="og:url" content="https://lucas55i.github.io/myPage/">
+    <meta property="og:image" content="https://lucas55i.github.io/myPage/assets/img/lucas-criado-por-ia.png">
+    <meta property="og:image:width" content="512">
+    <meta property="og:image:height" content="512">
+    <meta property="og:image:alt" content="Ilustração de Lucas Silva Correa de Jesus">
+    <link rel="canonical" href="https://lucas55i.github.io/myPage/">
+    <meta name="twitter:card" content="summary">
+
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232d2a28'/%3E%3Cpath d='M9 10l6 6-6 6M17 23h7' fill='none' stroke='%23faf7f2' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./assets/css/styles.css">
-    <script src="https://unpkg.com/scrollreveal"></script>
-    <script type="module" src="./assets/js/main.js" defer></script>
-    <title>Lucas Portifólio</title>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Lucas Silva Correa de Jesus",
+        "jobTitle": "Site Reliability Engineer",
+        "url": "https://lucas55i.github.io/myPage/",
+        "sameAs": [
+            "https://github.com/lucas55i",
+            "https://www.linkedin.com/in/lucas-s-c-jesus-5a1696192/"
+        ]
+    }
+    </script>
 </head>
-
 <body>
-    <nav id="navigation">
-        <div class="wrapper">
-            <a class="logo close" href="#home"> lucas55i </a>
-            <div class="menu">
-                <ul>
-                    <li>
-                        <a id="aboutNav" class="close" href="#about">Sobre mim</a>
-                    </li>
-                    <li>
-                        <a id="knowledgeNav" class="close" href="#knowledge">Conhecimentos</a>
-                    </li>
-                    <li>
-                        <a id="knowledgeNav" class="close" href="#projects">Projetos</a>
-                    </li>
-                </ul>
+    <!-- Ícones (sprite SVG reutilizável) -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+        <defs>
+            <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></symbol>
+            <symbol id="i-box" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.27 6.96 12 12.01l8.73-5.05M12 22.08V12"/></symbol>
+            <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7l10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></symbol>
+            <symbol id="i-branch" viewBox="0 0 24 24"><path d="M6 3v12"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></symbol>
+            <symbol id="i-activity" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol>
+            <symbol id="i-terminal" viewBox="0 0 24 24"><path d="m4 17 6-6-6-6M12 19h8"/></symbol>
+            <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></symbol>
+            <symbol id="i-server" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><path d="M6 6h.01M6 18h.01"/></symbol>
+            <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
+            <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+            <symbol id="i-layout" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></symbol>
+            <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+            <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+            <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 2C6.475 2 2 6.475 2 12a9.994 9.994 0 0 0 6.838 9.488c.5.087.687-.213.687-.476 0-.237-.013-1.024-.013-1.862-2.512.463-3.162-.612-3.362-1.175-.113-.288-.6-1.175-1.025-1.413-.35-.187-.85-.65-.013-.662.788-.013 1.35.725 1.538 1.025.9 1.512 2.338 1.087 2.912.825.088-.65.35-1.087.638-1.337-2.225-.25-4.55-1.113-4.55-4.938 0-1.088.387-1.987 1.025-2.688-.1-.25-.45-1.275.1-2.65 0 0 .837-.262 2.75 1.026a9.28 9.28 0 0 1 2.5-.338c.85 0 1.7.112 2.5.337 1.912-1.3 2.75-1.024 2.75-1.024.55 1.375.2 2.4.1 2.65.637.7 1.025 1.587 1.025 2.687 0 3.838-2.337 4.688-4.562 4.938.362.312.675.912.675 1.85 0 1.337-.013 2.412-.013 2.75 0 .262.188.574.688.474A10.016 10.016 0 0 0 22 12c0-5.525-4.475-10-10-10z" fill="currentColor" stroke="none"/></symbol>
+            <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M6.94 5a2 2 0 1 1-4-.002 2 2 0 0 1 4 .002zM7 8.48H3V21h4V8.48zm6.32 0H9.34V21h3.94v-6.57c0-3.66 4.77-4 4.77 0V21H22v-7.93c0-6.17-7.06-5.94-8.72-2.91l.04-1.68z" fill="currentColor" stroke="none"/></symbol>
+            <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37a4 4 0 1 1-7.914 1.173A4 4 0 0 1 16 11.37zM17.5 6.5h.01"/></symbol>
+            <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+            <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+            <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"/></symbol>
+            <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></symbol>
+            <symbol id="i-folder" viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></symbol>
+        </defs>
+    </svg>
 
-                <ul class="social-links">
-                    <li>
-                        <a href="https://instagram.com/lucas00jesus" title="Instagram" target="_blank"><svg width="24"
-                                height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path
-                                    d="M17 1.99997H7C4.23858 1.99997 2 4.23855 2 6.99997V17C2 19.7614 4.23858 22 7 22H17C19.7614 22 22 19.7614 22 17V6.99997C22 4.23855 19.7614 1.99997 17 1.99997Z"
-                                    stroke="#FFFAF1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                                <path
-                                    d="M15.9997 11.3701C16.1231 12.2023 15.981 13.0523 15.5935 13.7991C15.206 14.5459 14.5929 15.1515 13.8413 15.5297C13.0898 15.908 12.2382 16.0397 11.4075 15.906C10.5768 15.7723 9.80947 15.3801 9.21455 14.7852C8.61962 14.1903 8.22744 13.4229 8.09377 12.5923C7.96011 11.7616 8.09177 10.91 8.47003 10.1584C8.84829 9.40691 9.45389 8.7938 10.2007 8.4063C10.9475 8.0188 11.7975 7.87665 12.6297 8.00006C13.4786 8.12594 14.2646 8.52152 14.8714 9.12836C15.4782 9.73521 15.8738 10.5211 15.9997 11.3701Z"
-                                    stroke="#FFFAF1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                                <path d="M17.5 6.49997H17.51" stroke="#FFFAF1" stroke-width="2" stroke-linecap="round"
-                                    stroke-linejoin="round" />
-                            </svg>
+    <a class="skip-link" href="#main">Pular para o conteúdo</a>
+
+    <header class="topbar">
+        <a class="logo" href="#home" aria-label="Início">lucas55i<span aria-hidden="true">_</span></a>
+        <a class="menu-toggle" href="#sidebar" aria-label="Abrir menu">
+            <span></span><span></span><span></span>
+        </a>
+    </header>
+
+    <aside id="sidebar" class="sidebar" aria-label="Menu lateral">
+        <a class="logo sidebar-logo" href="#home" aria-label="Início">lucas55i<span aria-hidden="true">_</span></a>
+        <a class="menu-close" href="#fechar-menu" aria-label="Fechar menu">
+            <svg class="icon" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </a>
+
+        <div class="profile">
+            <img src="./assets/img/lucas-criado-por-ia.png" width="44" height="44" alt="">
+            <div>
+                <p class="profile-name">Lucas Jesus</p>
+                <p class="profile-role">Site Reliability Engineer</p>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav" aria-label="Navegação principal">
+            <p class="sidebar-label">Navegação</p>
+            <ul class="menu-links">
+                    <li><a href="#home"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg><span>Visão geral</span></a></li>
+                    <li><a href="#about"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg><span>Sobre</span></a></li>
+                    <li><a href="#experience"><svg class="icon" aria-hidden="true"><use href="#i-briefcase"/></svg><span>Experiência</span></a></li>
+                    <li><a href="#stack"><svg class="icon" aria-hidden="true"><use href="#i-cpu"/></svg><span>Tecnologias</span></a></li>
+                    <li><a href="#projects"><svg class="icon" aria-hidden="true"><use href="#i-folder"/></svg><span>Projetos</span></a></li>
+                    <li><a href="#architecture"><svg class="icon" aria-hidden="true"><use href="#i-layout"/></svg><span>Arquitetura e engenharia</span></a></li>
+                    <li><a href="#contact"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span>Contato</span></a></li>
+            </ul>
+        </nav>
+
+        <div class="sidebar-footer">
+            <p class="sidebar-label">Links</p>
+            <ul class="sidebar-social">
+                <li><a href="https://github.com/lucas55i" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a></li>
+                <li><a href="https://www.linkedin.com/in/lucas-s-c-jesus-5a1696192/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+                <li><a href="mailto:lucas.devj@outlook.com" aria-label="E-mail"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a></li>
+                <li><a href="https://instagram.com/lucas00jesus" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+            </ul>
+        </div>
+    </aside>
+    <a class="backdrop" href="#fechar-menu" aria-hidden="true" tabindex="-1"></a>
+
+    <div class="layout">
+    <main id="main">
+        <!-- 1. HERO -->
+        <section id="home" class="hero">
+            <div class="wrapper hero-grid">
+                <div class="hero-text">
+                    <p class="eyebrow">Site Reliability Engineer · DevOps · Cloud &amp; Infrastructure</p>
+                    <h1>Lucas Silva Correa de Jesus</h1>
+                    <p class="lead">
+                        Engenheiro de confiabilidade em ambiente bancário. Projeto, automatizo e opero
+                        infraestrutura cloud para sistemas críticos, combinando código, observabilidade e
+                        arquitetura, com o objetivo de evoluir para Software Architect.
+                    </p>
+                    <div class="actions">
+                        <a class="btn btn-primary" href="#contact">Entrar em contato</a>
+                        <a class="btn btn-ghost" href="https://github.com/lucas55i" target="_blank" rel="noopener noreferrer">
+                            <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> GitHub
                         </a>
+                        <a class="btn btn-ghost" href="https://www.linkedin.com/in/lucas-s-c-jesus-5a1696192/" target="_blank" rel="noopener noreferrer">
+                            <svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg> LinkedIn
+                        </a>
+                    </div>
+                </div>
+
+                <ul class="pillars" aria-label="Pilares de atuação">
+                    <li>
+                        <svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>
+                        <div>
+                            <h2>Engineering</h2>
+                            <p>Soluções em código para automatizar processos e operações.</p>
+                        </div>
                     </li>
                     <li>
-                        <a href="https://github.com/lucas55i" title="Github" target="_blank"><svg
-                                xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
-                                <path fill="none" d="M0 0h24v24H0z" />
-                                <path
-                                    d="M12 2C6.475 2 2 6.475 2 12a9.994 9.994 0 0 0 6.838 9.488c.5.087.687-.213.687-.476 0-.237-.013-1.024-.013-1.862-2.512.463-3.162-.612-3.362-1.175-.113-.288-.6-1.175-1.025-1.413-.35-.187-.85-.65-.013-.662.788-.013 1.35.725 1.538 1.025.9 1.512 2.338 1.087 2.912.825.088-.65.35-1.087.638-1.337-2.225-.25-4.55-1.113-4.55-4.938 0-1.088.387-1.987 1.025-2.688-.1-.25-.45-1.275.1-2.65 0 0 .837-.262 2.75 1.026a9.28 9.28 0 0 1 2.5-.338c.85 0 1.7.112 2.5.337 1.912-1.3 2.75-1.024 2.75-1.024.55 1.375.2 2.4.1 2.65.637.7 1.025 1.587 1.025 2.687 0 3.838-2.337 4.688-4.562 4.938.362.312.675.912.675 1.85 0 1.337-.013 2.412-.013 2.75 0 .262.188.574.688.474A10.016 10.016 0 0 0 22 12c0-5.525-4.475-10-10-10z"
-                                    fill="rgba(255,255,255,1)" />
-                            </svg>
-                        </a>
+                        <svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>
+                        <div>
+                            <h2>Reliability</h2>
+                            <p>Sistemas disponíveis, monitorados e preparados para incidentes.</p>
+                        </div>
                     </li>
                     <li>
-                        <a href="https://www.linkedin.com/in/lucas-s-c-jesus-5a1696192/" title="LinkedIn"
-                            target="_blank"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24"
-                                height="24">
-                                <path fill="none" d="M0 0h24v24H0z" />
-                                <path
-                                    d="M6.94 5a2 2 0 1 1-4-.002 2 2 0 0 1 4 .002zM7 8.48H3V21h4V8.48zm6.32 0H9.34V21h3.94v-6.57c0-3.66 4.77-4 4.77 0V21H22v-7.93c0-6.17-7.06-5.94-8.72-2.91l.04-1.68z"
-                                    fill="rgba(255,255,255,1)" />
-                            </svg>
-                        </a>
+                        <svg class="icon" aria-hidden="true"><use href="#i-layout"/></svg>
+                        <div>
+                            <h2>Architecture</h2>
+                            <p>Visão de escalabilidade, infraestrutura e desenho de soluções.</p>
+                        </div>
                     </li>
                 </ul>
             </div>
+        </section>
 
-            <button aria-expanded="false" aria-label="Abrir menu" class="open-menu open">
-                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M10 20H30" stroke="#00856F" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round" />
-                    <path d="M10 12H30" stroke="#00856F" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round" />
-                    <path d="M18 28L30 28" stroke="#00856F" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round" />
-                </svg>
-            </button>
-
-            <button aria-expanded="true" aria-label="Fechar menu" class="close-menu close">
-                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M30 10L10 30M10 10L30 30" stroke="#FFFAF1" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round" />
-                </svg>
-            </button>
-
-        </div>
-    </nav>
-
-    <section id="about">
-        <div class="wrapper">
-            <div class="col-a">
-                <header>
-                    <h2>Sobre mim</h2>
-                </header>
-                <div class="content">
+        <!-- 2. SOBRE -->
+        <section id="about" class="section">
+            <div class="wrapper">
+            <div class="about-grid">
+                <div class="about-text">
+                    <p class="eyebrow">01 · Sobre</p>
+                    <h2>Infraestrutura tratada como software</h2>
                     <p>
-                        Olá! Meu nome é <strong>Lucas Silva Correa de Jesus</strong>, sou graduado em <strong>Análise e
-                            Desenvolvimento de Sistemas</strong> pela <strong>UMESP</strong>.<br><br>
-
-                        Atuo como <strong>DevOps Developer</strong>, com foco em sustentação e implantação de software.
-                        Tenho experiência prática com ferramentas modernas e metodologias ágeis, sempre buscando
-                        entregar soluções escaláveis, automatizadas e eficientes para ambientes de produção e
-                        desenvolvimento.<br><br>
-
-                        Busco gerar impacto direto no negócio por meio da transformação digital e da implementação de
-                        soluções inovadoras — sempre com foco em <strong>qualidade</strong>, <strong>segurança</strong>
-                        e <strong>desempenho</strong>.
+                        Sou graduado em <strong>Análise e Desenvolvimento de Sistemas</strong> pela
+                        <strong>UMESP</strong> e atuo como <strong>Site Reliability Engineer</strong> em um
+                        ambiente bancário, com serviços críticos e relacionados a pagamentos e Pix.
+                    </p>
+                    <p>
+                        Meu trabalho parte de uma premissa: infraestrutura deve ser versionada, reproduzível e
+                        observável. Por isso uso <strong>Infrastructure as Code</strong>, pipelines de CI/CD e
+                        automação em código para reduzir trabalho manual e tornar a operação previsível.
+                    </p>
+                    <p>
+                        Meu próximo passo é a arquitetura de software. Estou combinando a base de desenvolvimento
+                        com a experiência em infraestrutura e cloud para participar do desenho das soluções, e
+                        não apenas da sua operação.
                     </p>
                 </div>
-
+                <figure class="about-photo">
+                    <img src="./assets/img/lucas-criado-por-ia.png" width="512" height="512" loading="lazy"
+                        alt="Ilustração de Lucas, gerada por inteligência artificial.">
+                </figure>
             </div>
-            <div class="col-b">
-                <img src="./assets/img/lucas-criado-por-ia.png" alt="Imagem de Lucas criada por IA.">
-
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section id="knowledge">
-        <div class="wrapper">
-            <header>
-                <h2>Habilidades e Especializações</h2>
-            </header>
-            <div class="content">
-                <div class="cards">
-                    <div class="card">
-                        <ul>
-                            <li><strong>Cloud:</strong> Amazon Web Services (AWS), Microsoft Azure</li>
-                            <li><strong>Containers e Microsserviços:</strong> Kubernetes, Docker</li>
-                            <li><strong>Infraestrutura como Código (IaC):</strong> Terraform, Ansible, CloudFormation,
-                                SaltStack</li>
-                            <li><strong>Integração e Entrega Contínuas (CI/CD):</strong> GitLab CI, GitHub Actions,
-                                Jenkins</li>
-                            <li><strong>Programação e Scripting:</strong> Bash, Python, Node.js</li>
-                            <li><strong>Sistemas Operacionais:</strong> Linux (diversas distribuições), Windows Server
-                            </li>
+        <!-- 3. EXPERIÊNCIA -->
+        <section id="experience" class="section">
+            <div class="wrapper">
+                <header class="section-head">
+                    <p class="eyebrow">02 · Experiência</p>
+                    <h2>Atuação profissional</h2>
+                </header>
+
+                <article class="card experience">
+                    <header>
+                        <div>
+                            <h3>Site Reliability Engineer</h3>
+                            <!-- PREENCHER: nome da instituição e período (ex.: "Banco X · 2023 – atual") -->
+                            <p class="meta">Instituição financeira · Ambiente bancário</p>
+                        </div>
+                        <span class="tag">Atual</span>
+                    </header>
+                    <p>
+                        Responsável pela infraestrutura e pela confiabilidade de serviços tecnológicos em um
+                        ambiente crítico, que inclui aplicações financeiras e serviços de pagamentos, como o Pix.
+                    </p>
+                    <ul class="checklist">
+                        <li>Garantia de disponibilidade e confiabilidade de aplicações e serviços.</li>
+                        <li>Observabilidade e monitoramento de aplicações e infraestrutura.</li>
+                        <li>Troubleshooting e resolução de incidentes em produção.</li>
+                        <li>Automação operacional para reduzir tarefas manuais e repetitivas.</li>
+                        <li>Sustentação e evolução de infraestrutura em ambientes críticos.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- 4. TECNOLOGIAS -->
+        <section id="stack" class="section">
+            <div class="wrapper">
+                <header class="section-head">
+                    <p class="eyebrow">03 · Tecnologias</p>
+                    <h2>Stack organizada por área</h2>
+                </header>
+
+                <div class="stack-grid">
+                    <article class="card stack">
+                        <h3><svg class="icon" aria-hidden="true"><use href="#i-cloud"/></svg> Cloud Computing</h3>
+                        <ul class="chips">
+                            <li>AWS</li><li>Microsoft Azure</li>
                         </ul>
-                    </div>
+                    </article>
+
+                    <article class="card stack">
+                        <h3><svg class="icon" aria-hidden="true"><use href="#i-box"/></svg> Containers e Orquestração</h3>
+                        <ul class="chips">
+                            <li>Kubernetes</li><li>Docker</li><li>K3s</li><li>Kubespray</li><li>Helm / Helmfile</li><li>kind</li>
+                        </ul>
+                    </article>
+
+                    <article class="card stack">
+                        <h3><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg> Infrastructure as Code</h3>
+                        <ul class="chips">
+                            <li>Terraform</li><li>Ansible</li><li>Módulos e Workspaces</li><li>Automação de infraestrutura</li>
+                        </ul>
+                    </article>
+
+                    <article class="card stack">
+                        <h3><svg class="icon" aria-hidden="true"><use href="#i-branch"/></svg> CI/CD e GitOps</h3>
+                        <ul class="chips">
+                            <li>Jenkins</li><li>ArgoCD</li><li>Pipelines de CI/CD</li>
+                        </ul>
+                    </article>
+
+                    <article class="card stack">
+                        <h3><svg class="icon" aria-hidden="true"><use href="#i-activity"/></svg> Observabilidade e Monitoramento</h3>
+                        <ul class="chips">
+                            <li>Prometheus</li><li>Grafana</li><li>Zabbix</li>
+                        </ul>
+                    </article>
+
+                    <article class="card stack">
+                        <h3><svg class="icon" aria-hidden="true"><use href="#i-terminal"/></svg> Sistemas e Desenvolvimento</h3>
+                        <ul class="chips">
+                            <li>Linux</li><li>Python</li><li>Shell Script</li><li>Git</li>
+                        </ul>
+                    </article>
+
+                    <article class="card stack">
+                        <h3><svg class="icon" aria-hidden="true"><use href="#i-database"/></svg> Bancos de dados e infraestrutura</h3>
+                        <ul class="chips">
+                            <li>PostgreSQL</li><li>Amazon RDS</li><li>Amazon ElastiCache</li>
+                        </ul>
+                    </article>
                 </div>
             </div>
-        </div>
-    </section>
-    <section id="projects">
-        <div class="wrapper">
-            <header>
-                <h2>Projetos</h2>
-            </header>
-            <div class="content">
-                <div class="cards">
-                    <div class="card">
-                        <img src="./assets/img/js.png" alt="Ícone do Javascript." />
+        </section>
 
-                        <h3>Projeto - 1</h3>
+        <!-- 5. PROJETOS -->
+        <section id="projects" class="section">
+            <div class="wrapper">
+                <header class="section-head">
+                    <p class="eyebrow">04 · Projetos</p>
+                    <h2>Projetos técnicos e experiências práticas</h2>
+                </header>
+
+                <div class="projects-grid">
+                    <article class="card project">
+                        <svg class="icon icon-lg" aria-hidden="true"><use href="#i-server"/></svg>
+                        <h3>Homelab e infraestrutura própria</h3>
+                        <p class="project-label">Contexto</p>
                         <p>
-                            Teste
+                            Laboratório pessoal para estudar e validar práticas de infraestrutura, orquestração e
+                            automação fora do ambiente de trabalho.
                         </p>
-                    </div>
-                    <div class="card">
-                        <img src="./assets/img/js.png" alt="Ícone do Javascript." />
+                        <p class="project-label">Escopo</p>
+                        <ul class="checklist">
+                            <li>Virtualização com Proxmox.</li>
+                            <li>Clusters Kubernetes e K3s.</li>
+                            <li>Automação com Ansible e Terraform.</li>
+                            <li>Serviços em containers Docker.</li>
+                            <li>Pi-hole para DNS e bloqueio de anúncios.</li>
+                            <li>Monitoramento e estudos de infraestrutura.</li>
+                        </ul>
+                        <p class="project-label">Tecnologias</p>
+                        <ul class="chips">
+                            <li>Proxmox</li><li>Kubernetes</li><li>K3s</li><li>Ansible</li><li>Terraform</li><li>Docker</li><li>Pi-hole</li>
+                        </ul>
+                    </article>
 
-
-                        <h3>Projeto - 1</h3>
+                    <article class="card project">
+                        <svg class="icon icon-lg" aria-hidden="true"><use href="#i-shield"/></svg>
+                        <h3>Automação e confiabilidade</h3>
+                        <p class="project-label">Contexto</p>
                         <p>
-                            Teste
+                            Automação de operações para tornar a sustentação de serviços mais previsível e reduzir
+                            intervenção manual.
                         </p>
-                    </div>
-                    <div class="card">
-                        <img src="./assets/img/js.png" alt="Ícone do Javascript." />
+                        <p class="project-label">Escopo</p>
+                        <ul class="checklist">
+                            <li>Automação de operações com AWS, Ansible e Zabbix.</li>
+                            <li>Scripts e automações para recuperação de serviços.</li>
+                            <li>Monitoramento de aplicações e infraestrutura.</li>
+                        </ul>
+                        <p class="project-label">Tecnologias</p>
+                        <ul class="chips">
+                            <li>AWS</li><li>Ansible</li><li>Zabbix</li><li>Shell Script</li><li>Python</li>
+                        </ul>
+                    </article>
 
-
-                        <h3>Projeto - 1</h3>
+                    <article class="card project">
+                        <svg class="icon icon-lg" aria-hidden="true"><use href="#i-layers"/></svg>
+                        <h3>Infraestrutura como código</h3>
+                        <p class="project-label">Contexto</p>
                         <p>
-                            Teste
+                            Padronização e reprodutibilidade de ambientes cloud por meio de código versionado.
                         </p>
-                    </div>
+                        <p class="project-label">Escopo</p>
+                        <ul class="checklist">
+                            <li>Criação e manutenção de módulos Terraform.</li>
+                            <li>Gerenciamento de infraestrutura e recursos cloud.</li>
+                            <li>Automação de configurações com Ansible.</li>
+                        </ul>
+                        <p class="project-label">Tecnologias</p>
+                        <ul class="chips">
+                            <li>Terraform</li><li>Ansible</li><li>AWS</li><li>Git</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <p class="note">
+                    Os repositórios públicos estão no
+                    <a href="https://github.com/lucas55i" target="_blank" rel="noopener noreferrer">GitHub</a>.
+                </p>
+            </div>
+        </section>
+
+        <!-- 6. ARQUITETURA E ENGENHARIA -->
+        <section id="architecture" class="section">
+            <div class="wrapper">
+                <header class="section-head">
+                    <p class="eyebrow">05 · Arquitetura e engenharia</p>
+                    <h2>Como penso infraestrutura e sistemas</h2>
+                </header>
+
+                <div class="arch-grid">
+                    <article class="card arch">
+                        <h3>Infraestrutura e cloud</h3>
+                        <p>
+                            Desenho de ambientes em AWS e Azure, com redes, computação, bancos de dados gerenciados
+                            e cache (RDS, ElastiCache), provisionados como código com Terraform.
+                        </p>
+                    </article>
+                    <article class="card arch">
+                        <h3>Sistemas distribuídos</h3>
+                        <p>
+                            Aplicações em containers orquestrados com Kubernetes, considerando escalabilidade,
+                            alta disponibilidade e comportamento sob falha.
+                        </p>
+                    </article>
+                    <article class="card arch">
+                        <h3>Automação e entrega</h3>
+                        <p>
+                            Configuração com Ansible, pipelines de CI/CD com Jenkins e entrega declarativa com
+                            ArgoCD, com Git como fonte da verdade.
+                        </p>
+                    </article>
+                    <article class="card arch">
+                        <h3>Observabilidade</h3>
+                        <p>
+                            Métricas e alertas com Prometheus, Grafana e Zabbix para detectar problemas cedo e
+                            apoiar a análise de incidentes.
+                        </p>
+                    </article>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <footer>
-        <div class="wrapper">
-            <div class="col-b">
-                <ul class="social-links">
+        <!-- 7. CONTATO -->
+        <section id="contact" class="section">
+            <div class="wrapper">
+                <header class="section-head">
+                    <p class="eyebrow">06 · Contato</p>
+                    <h2>Vamos conversar</h2>
+                    <p class="section-sub">
+                        Aberto a conversas sobre posições de SRE, DevOps, Cloud, Platform e Infraestrutura.
+                    </p>
+                </header>
+
+                <ul class="contact-list">
+                    <!-- Confirmar: e-mail extraído do autor dos commits do repositório -->
                     <li>
-                        <a href="https://instagram.com/lucas00jesus" title="Instagram" target="_blank"><svg width="24"
-                                height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path
-                                    d="M17 1.99997H7C4.23858 1.99997 2 4.23855 2 6.99997V17C2 19.7614 4.23858 22 7 22H17C19.7614 22 22 19.7614 22 17V6.99997C22 4.23855 19.7614 1.99997 17 1.99997Z"
-                                    stroke="#FFFAF1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                                <path
-                                    d="M15.9997 11.3701C16.1231 12.2023 15.981 13.0523 15.5935 13.7991C15.206 14.5459 14.5929 15.1515 13.8413 15.5297C13.0898 15.908 12.2382 16.0397 11.4075 15.906C10.5768 15.7723 9.80947 15.3801 9.21455 14.7852C8.61962 14.1903 8.22744 13.4229 8.09377 12.5923C7.96011 11.7616 8.09177 10.91 8.47003 10.1584C8.84829 9.40691 9.45389 8.7938 10.2007 8.4063C10.9475 8.0188 11.7975 7.87665 12.6297 8.00006C13.4786 8.12594 14.2646 8.52152 14.8714 9.12836C15.4782 9.73521 15.8738 10.5211 15.9997 11.3701Z"
-                                    stroke="#FFFAF1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                                <path d="M17.5 6.49997H17.51" stroke="#FFFAF1" stroke-width="2" stroke-linecap="round"
-                                    stroke-linejoin="round" />
-                            </svg>
+                        <a href="mailto:lucas.devj@outlook.com">
+                            <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+                            <span>E-mail</span><small>lucas.devj@outlook.com</small>
                         </a>
                     </li>
                     <li>
-                        <a href="https://github.com/lucas55i" title="Github" target="_blank"><svg
-                                xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
-                                <path fill="none" d="M0 0h24v24H0z" />
-                                <path
-                                    d="M12 2C6.475 2 2 6.475 2 12a9.994 9.994 0 0 0 6.838 9.488c.5.087.687-.213.687-.476 0-.237-.013-1.024-.013-1.862-2.512.463-3.162-.612-3.362-1.175-.113-.288-.6-1.175-1.025-1.413-.35-.187-.85-.65-.013-.662.788-.013 1.35.725 1.538 1.025.9 1.512 2.338 1.087 2.912.825.088-.65.35-1.087.638-1.337-2.225-.25-4.55-1.113-4.55-4.938 0-1.088.387-1.987 1.025-2.688-.1-.25-.45-1.275.1-2.65 0 0 .837-.262 2.75 1.026a9.28 9.28 0 0 1 2.5-.338c.85 0 1.7.112 2.5.337 1.912-1.3 2.75-1.024 2.75-1.024.55 1.375.2 2.4.1 2.65.637.7 1.025 1.587 1.025 2.687 0 3.838-2.337 4.688-4.562 4.938.362.312.675.912.675 1.85 0 1.337-.013 2.412-.013 2.75 0 .262.188.574.688.474A10.016 10.016 0 0 0 22 12c0-5.525-4.475-10-10-10z"
-                                    fill="rgba(255,255,255,1)" />
-                            </svg>
+                        <a href="https://github.com/lucas55i" target="_blank" rel="noopener noreferrer">
+                            <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+                            <span>GitHub</span><small>github.com/lucas55i</small>
                         </a>
                     </li>
                     <li>
-                        <a href="https://www.linkedin.com/in/lucas-s-c-jesus-5a1696192/" title="LinkedIn"
-                            target="_blank"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24"
-                                height="24">
-                                <path fill="none" d="M0 0h24v24H0z" />
-                                <path
-                                    d="M6.94 5a2 2 0 1 1-4-.002 2 2 0 0 1 4 .002zM7 8.48H3V21h4V8.48zm6.32 0H9.34V21h3.94v-6.57c0-3.66 4.77-4 4.77 0V21H22v-7.93c0-6.17-7.06-5.94-8.72-2.91l.04-1.68z"
-                                    fill="rgba(255,255,255,1)" />
-                            </svg>
+                        <a href="https://www.linkedin.com/in/lucas-s-c-jesus-5a1696192/" target="_blank" rel="noopener noreferrer">
+                            <svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>
+                            <span>LinkedIn</span><small>lucas-s-c-jesus</small>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://instagram.com/lucas00jesus" target="_blank" rel="noopener noreferrer">
+                            <svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg>
+                            <span>Instagram</span><small>@lucas00jesus</small>
                         </a>
                     </li>
                 </ul>
             </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrapper footer-inner">
+            <p>© 2025 Lucas Silva Correa de Jesus</p>
+            <a href="#home">Voltar ao topo ↑</a>
         </div>
     </footer>
+    </div>
 </body>
-
 </html>
