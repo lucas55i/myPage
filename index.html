@@ -322,6 +322,7 @@
                         <ul class="chips">
                             <li>Proxmox</li><li>Kubernetes</li><li>K3s</li><li>Ansible</li><li>Terraform</li><li>Docker</li><li>Pi-hole</li>
                         </ul>
+                        <a class="repo-link" href="https://github.com/lucas55i/homelab" target="_blank" rel="noopener noreferrer">Ver repositório<span class="sr-only"> homelab no GitHub</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
                     </article>
 
                     <article class="card project">
@@ -364,10 +365,48 @@
                     </article>
                 </div>
 
-                <p class="note">
-                    Os repositórios públicos estão no
-                    <a href="https://github.com/lucas55i" target="_blank" rel="noopener noreferrer">GitHub</a>.
-                </p>
+                <div class="repos-head">
+                    <h3>Repositórios no GitHub</h3>
+                    <a class="repo-link" href="https://github.com/lucas55i" target="_blank" rel="noopener noreferrer">Ver todos <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                </div>
+                <div class="repos-grid">
+                    <article class="card repo">
+                        <h4 class="repo-name"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>homelab</h4>
+                        <p>Infraestrutura do homelab como código: VMs no Proxmox provisionadas com Terraform, configuração com roles Ansible e cluster K3s com 3 nós, monitorado com Prometheus e Grafana. A documentação registra cada etapa e o troubleshooting.</p>
+                        <ul class="chips"><li>Terraform</li><li>Proxmox</li><li>Ansible</li><li>K3s</li><li>Prometheus</li><li>Grafana</li></ul>
+                        <a class="repo-link" href="https://github.com/lucas55i/homelab" target="_blank" rel="noopener noreferrer">Ver repositório<span class="sr-only"> homelab no GitHub</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                    </article>
+                    <article class="card repo">
+                        <h4 class="repo-name"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>tf-workspaces</h4>
+                        <p>Infraestrutura AWS com Terraform separada por ambiente (dev, hom e prod), com um backend S3 por ambiente e módulos de rede e ElastiCache.</p>
+                        <ul class="chips"><li>Terraform</li><li>AWS</li><li>Workspaces</li><li>S3 backend</li><li>ElastiCache</li></ul>
+                        <a class="repo-link" href="https://github.com/lucas55i/tf-workspaces" target="_blank" rel="noopener noreferrer">Ver repositório<span class="sr-only"> tf-workspaces no GitHub</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                    </article>
+                    <article class="card repo">
+                        <h4 class="repo-name"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>terraform-elastic-cache-redis</h4>
+                        <p>Módulos Terraform para Amazon ElastiCache (Redis) e para a rede de suporte: VPC, subnets públicas e privadas, Internet Gateway e NAT Gateway.</p>
+                        <ul class="chips"><li>Terraform</li><li>AWS</li><li>ElastiCache</li><li>Redis</li><li>VPC</li></ul>
+                        <a class="repo-link" href="https://github.com/lucas55i/terraform-elastic-cache-redis" target="_blank" rel="noopener noreferrer">Ver repositório<span class="sr-only"> terraform-elastic-cache-redis no GitHub</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                    </article>
+                    <article class="card repo">
+                        <h4 class="repo-name"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>terraform-ec2-sg-key</h4>
+                        <p>Módulos Terraform para EC2, Security Group, key pair, VPC e S3, com validação por pre-commit e documentação gerada pelo terraform-docs.</p>
+                        <ul class="chips"><li>Terraform</li><li>AWS</li><li>EC2</li><li>pre-commit</li><li>terraform-docs</li></ul>
+                        <a class="repo-link" href="https://github.com/lucas55i/terraform-ec2-sg-key" target="_blank" rel="noopener noreferrer">Ver repositório<span class="sr-only"> terraform-ec2-sg-key no GitHub</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                    </article>
+                    <article class="card repo">
+                        <h4 class="repo-name"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>devops</h4>
+                        <p>Laboratórios de estudo: clusters Kubernetes com kind e Kubespray, charts Helm, Jenkins shared libraries, EKS provisionado com Terraform, playbooks Ansible e monitoramento com Prometheus e Grafana.</p>
+                        <ul class="chips"><li>Kubernetes</li><li>Kubespray</li><li>kind</li><li>Helm</li><li>Jenkins</li><li>Ansible</li><li>Terraform</li></ul>
+                        <a class="repo-link" href="https://github.com/lucas55i/devops" target="_blank" rel="noopener noreferrer">Ver repositório<span class="sr-only"> devops no GitHub</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                    </article>
+                    <article class="card repo">
+                        <h4 class="repo-name"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>api-flask-mongodb</h4>
+                        <p>API em Flask com MongoDB em containers, pipeline no GitHub Actions (pylint e publicação da imagem no Docker Hub) e métricas expostas para o Prometheus, com regras de alerta.</p>
+                        <ul class="chips"><li>Python</li><li>Flask</li><li>MongoDB</li><li>Docker</li><li>GitHub Actions</li><li>Prometheus</li></ul>
+                        <a class="repo-link" href="https://github.com/lucas55i/api-flask-mongodb" target="_blank" rel="noopener noreferrer">Ver repositório<span class="sr-only"> api-flask-mongodb no GitHub</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                    </article>
+                </div>
             </div>
         </section>
 
